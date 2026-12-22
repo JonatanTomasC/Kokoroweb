@@ -32,7 +32,7 @@
     ['Sushi para mi hotel', '¿Ofrecéis sushi para el buffet de un hotel?'],
     ['Catering para un evento', '¿Qué incluye el catering para eventos?'],
     ['Hacer un pedido', '¿Cómo puedo hacer un pedido de sushi?'],
-    ['Formación', '¿Qué cursos y talleres ofrecéis?'],
+    ['Formación', '¿Ofrecéis formación o algún taller de sushi?'],
     ['Franquicia', '¿Cómo funciona la franquicia Kokoro?']
   ];
 
